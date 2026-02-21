@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>İletişim - Web Rehberim</title>
+    <link rel="stylesheet" href="steel.css">
+</head>
+<body>
+
+    <!-- Navigasyon Menüsü -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="hakkinda.html">Hakkında</a></li>
+            <li><a href="servisler.html">Servisler</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sayfa içeriği -->
+    <main>
+        <!-- Sayfa Başlığı -->
+        <h2>Bize Ulaşın</h2>
+        <p>Aşağıdaki formu doldurarak veya iletişim bilgilerimizi kullanarak bizimle irtibata geçebilirsiniz. Size en kısa sürede geri dönüş yapacağız.</p>
+
+        <!-- İletişim bilgilerini içeren liste -->
+        <h3>İletişim Bilgilerimiz</h3>
+        <ul>
+            <li><strong>Adres:</strong> Teknoloji Vadisi, No: 42, 34000, İstanbul, Türkiye</li>
+            <li><strong>Telefon:</strong> +90 212 123 45 67</li>
+            <li><strong>E-posta:</strong> <a href="mailto:info@webrehberim.com">info@webrehberim.com</a></li>
+        </ul>
+
+        <!-- İletişim Formu -->
+        <h3>Mesaj Gönderin</h3>
+        <!-- 'form' etiketi, kullanıcıdan veri almak için kullanılır. 'action' özniteliği, form verilerinin nereye gönderileceğini belirtir. '#' geçici bir değerdir. 'method="post"' verilerin nasıl gönderileceğini belirtir. -->
+        <form action="#" method="post">
+            <!-- 'label' kullanıcıya hangi bilgiyi girmesi gerektiğini açıklar. 'for' özniteliği, ilgili 'input' elemanının 'id'si ile eşleşir. -->
+            <label for="name">Adınız Soyadınız:</label>
+            <!-- 'input type="text"' metin girişi için bir alan oluşturur. 'required' bu alanın doldurulmasının zorunlu olduğunu belirtir. -->
+            <input type="text" id="name" name="user_name" required>
+
+            <label for="email">E-posta Adresiniz:</label>
+            <!-- 'input type="email"' e-posta formatında giriş yapılmasını sağlar. -->
+            <input type="email" id="email" name="user_email" required>
+
+            <label for="message">Mesajınız:</label>
+            <!-- 'textarea' çok satırlı metin girişi için kullanılır. -->
+            <textarea id="message" name="user_message" rows="6" required></textarea>
+
+            <!-- 'button type="submit"' formu göndermek için kullanılır. -->
+            <button type="submit">Gönder</button>
+        </form>
+    </main>
+
+</body>
+</html>

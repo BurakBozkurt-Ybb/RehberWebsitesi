@@ -1,0 +1,119 @@
+/* GENEL STİLLER */
+body {
+    font-family: Arial, sans-serif; /* Yazı tipi ailesini belirler */
+    margin: 0; /* Sayfanın dış kenar boşluğunu sıfırlar */
+    padding: 0; /* Sayfanın iç kenar boşluğunu sıfırlar */
+    background-color: #f4f4f4; /* Sayfanın arka plan rengi */
+    color: #333; /* Genel metin rengi */
+}
+
+/* ANA İÇERİK ALANI */
+main {
+    padding: 20px; /* Ana içerik alanına iç boşluk ekler */
+    max-width: 960px; /* İçeriğin maksimum genişliğini sınırlar */
+    margin: 20px auto; /* İçeriği yatayda ortalar ve üst/alt boşluk verir */
+    background-color: #fff; /* İçerik alanının arka plan rengi */
+    border-radius: 8px; /* Köşeleri yuvarlatır */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Hafif bir gölge efekti ekler */
+}
+
+/* NAVİGASYON MENÜSÜ */
+nav {
+    background-color: #2c3e50; /* Menünün arka plan rengi */
+    color: #ecf0f1; /* Menü metin rengi */
+    padding: 10px 0; /* Üst ve alt iç boşluk */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Menünün altına gölge ekler */
+}
+
+nav ul {
+    list-style: none; /* Liste işaretlerini kaldırır */
+    padding: 0;
+    margin: 0;
+    text-align: center; /* Menü öğelerini ortalar */
+}
+
+nav ul li {
+    display: inline-block; /* Liste öğelerini yan yana dizer */
+    margin: 0 15px; /* Öğeler arasına yatay boşluk ekler */
+}
+
+nav ul li a {
+    color: #ecf0f1; /* Bağlantı metin rengi */
+    text-decoration: none; /* Bağlantıların altını çizmeyi kaldırır */
+    font-weight: bold; /* Yazı tipini kalın yapar */
+    padding: 10px 15px; /* Bağlantılara iç boşluk verir */
+    border-radius: 5px; /* Bağlantıların köşelerini yuvarlatır */
+    transition: background-color 0.3s, color 0.3s; /* Renk değişimlerine yumuşak bir geçiş efekti ekler */
+}
+
+/* Fare ile üzerine gelindiğinde bağlantı stili */
+nav ul li a:hover {
+    background-color: #3498db; /* Arka plan rengini değiştirir */
+    color: #fff; /* Metin rengini değiştirir */
+}
+
+/* BAŞLIKLAR */
+h1, h2, h3 {
+    color: #2c3e50; /* Başlıkların rengini belirler */
+}
+
+h1 {
+    text-align: center; /* Ana başlığı ortalar */
+    margin-bottom: 20px;
+}
+
+/* GÖRSEL */
+img {
+    max-width: 100%; /* Resmin maksimum genişliğini %100 yapar, böylece taşmaları engeller */
+    height: auto; /* Yüksekliği otomatik ayarlar */
+    display: block; /* Altında fazladan boşluk kalmasını engeller */
+    margin: 20px auto; /* Resmi ortalar */
+    border-radius: 8px; /* Resmin köşelerini yuvarlatır */
+}
+
+/* LİSTELER (Sıralı ve Sırasız) */
+ul, ol {
+    padding-left: 20px; /* Liste öğelerinin sol iç boşluğunu ayarlar */
+    line-height: 1.8; /* Satır yüksekliğini artırarak okunabilirliği iyileştirir */
+}
+
+ul li {
+    margin-bottom: 10px; /* Liste elemanları arasına alt boşluk ekler */
+}
+
+/* İLETİŞİM FORMU */
+form {
+    margin-top: 30px; /* Formun üstüne boşluk ekler */
+}
+
+form label {
+    display: block; /* Etiketleri blok seviyesine getirir (her biri yeni bir satırda başlar) */
+    margin-bottom: 8px; /* Etiketlerin altına boşluk ekler */
+    font-weight: bold; /* Etiket metnini kalın yapar */
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    width: 100%; /* Giriş alanlarının genişliğini %100 yapar */
+    padding: 12px; /* Giriş alanlarına iç boşluk ekler */
+    margin-bottom: 20px; /* Giriş alanlarının altına boşluk ekler */
+    border: 1px solid #ccc; /* Kenarlık stili */
+    border-radius: 4px; /* Köşeleri yuvarlatır */
+    box-sizing: border-box; /* padding ve border'ın genişliğe dahil edilmesini sağlar */
+}
+
+form button {
+    background-color: #3498db; /* Butonun arka plan rengi */
+    color: white; /* Buton metin rengi */
+    padding: 12px 20px; /* Butona iç boşluk ekler */
+    border: none; /* Kenarlığı kaldırır */
+    border-radius: 4px; /* Köşeleri yuvarlatır */
+    cursor: pointer; /* Fare imlecini el işareti yapar */
+    font-size: 16px;
+    transition: background-color 0.3s; /* Arka plan rengi değişimine geçiş efekti ekler */
+}
+
+form button:hover {
+    background-color: #2980b9; /* Fare ile üzerine gelindiğinde butonun rengini koyulaştırır */
+}
